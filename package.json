@@ -1,0 +1,66 @@
+{
+  "name": "sequelize-pgvector",
+  "version": "1.0.0",
+  "description": "pgvector support for Sequelize ORM - Vector similarity search made easy",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./types": "./src/types/Vector.js",
+    "./operators": "./src/operators/distance.js",
+    "./mixins": "./src/mixins/VectorModel.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "sequelize",
+    "pgvector",
+    "postgresql",
+    "vector",
+    "embedding",
+    "similarity",
+    "search",
+    "ai",
+    "machine-learning",
+    "openai",
+    "rag",
+    "cosine",
+    "euclidean",
+    "knn"
+  ],
+  "author": "AI Zollege",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/sequelize-pgvector.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/sequelize-pgvector/issues"
+  },
+  "homepage": "https://github.com/your-org/sequelize-pgvector#readme",
+  "peerDependencies": {
+    "sequelize": "^6.0.0",
+    "pg": "^8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "pg": {
+      "optional": false
+    }
+  },
+  "optionalDependencies": {},
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
